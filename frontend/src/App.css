@@ -1,0 +1,21 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f7f6; color: #333; }
+.container { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+.card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.auth-card { max-width: 400px; margin: 4rem auto; text-align: center; }
+input { width: 100%; padding: 0.75rem; margin: 0.5rem 0; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+button { width: 100%; padding: 0.75rem; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+button:hover { background: #0056b3; }
+.toggle { color: #007bff; cursor: pointer; font-size: 0.9rem; margin-top: 1rem; }
+.error { color: red; margin-top: 1rem; }
+.alert { background: #d4edda; color: #155724; padding: 1rem; border-radius: 4px; margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.job-item { border-bottom: 1px solid #eee; padding: 1rem 0; }
+.job-item h4 { margin: 0 0 0.5rem 0; }
+.job-item p { margin: 0 0 1rem 0; color: #666; font-size: 0.9rem; }
+.job-item button { width: auto; padding: 0.5rem 1rem; font-size: 0.9rem; }
+.role-badge { background: #e9ecef; padding: 0.3rem 0.6rem; border-radius: 20px; font-size: 0.8rem; margin-right: 1rem; }
+.logout-btn { width: auto; background: #dc3545; padding: 0.5rem 1rem; }
+.logout-btn:hover { background: #c82333; }
+.stats { list-style: none; padding: 0; }
+.stats li { padding: 0.75rem 0; border-bottom: 1px solid #eee; }
